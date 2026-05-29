@@ -25,9 +25,7 @@ A simple Python-based Expense Tracker developed as part of the DecodeLabs Indust
 
 ## Project Structure
 
-```text
 expense_tracker.py    -> Main Python program
-```
 
 ## How It Works
 
@@ -39,7 +37,6 @@ expense_tracker.py    -> Main Python program
 
 ## Example Output
 
-```text
 Enter number of expenses: 3
 
 Enter expense 1: 100
@@ -48,26 +45,9 @@ Enter expense 3: 20
 
 Total Spent: 170
 
-Do you want to calculate again? (yes/no)
-```
 
 ## Key Learning Outcomes
-
-* Understanding accumulators:
-
-```python
-total = total + expense
-```
-
 * Performing mathematical calculations
 * Processing multiple user inputs
 * Building logic using loops and conditions
-
-## Future Improvements
-
-* Category-wise expense tracking
-* Expense history storage using files
-* Monthly expense reports
-* Data visualization
-* GUI version using Tkinter
 
