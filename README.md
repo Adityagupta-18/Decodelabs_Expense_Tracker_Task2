@@ -71,10 +71,3 @@ total = total + expense
 * Data visualization
 * GUI version using Tkinter
 
-## Author
-
-Aditya Gupta
-
-## Internship
-
-Developed during the Industrial Training Internship at DecodeLabs.
