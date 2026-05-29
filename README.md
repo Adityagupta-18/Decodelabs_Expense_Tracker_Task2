@@ -1,4 +1,4 @@
-# Decodelabs_Expanse_Tracker_Task2
+# Decodelabs_Expense_Tracker_Task2
 # Python Expense Tracker
 
 A simple Python-based Expense Tracker developed as part of the DecodeLabs Industrial Training Program. This project allows users to enter multiple expense amounts, calculates the total expenditure, and demonstrates the fundamentals of backend logic and data processing using Python.
